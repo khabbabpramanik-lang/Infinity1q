@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">OmniAI</string>
+    <string name="auth_tagline">Online + Offline All-in-One AI Studio</string>
+    <string name="auth_headline">Build Apps, Games, Media &amp; Search</string>
+    <string name="auth_subtitle">Gemini 4 Hydrogen &amp; Argon, Nano Banana Image Lab, Live Google/Yahoo Web Search, Offline Engine, and 35+ Extensible AI &amp; Cloud Connectors.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="checking_session">Checking session…</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="chat_input_hint">Ask anything, write code, or search web…</string>
+</resources>

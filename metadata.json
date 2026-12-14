@@ -1,0 +1,6 @@
+{
+  "name": "OmniAI",
+  "description": "All-in-one online & offline AI Studio for chat, multi-language app/game/code generation, AI image studio, web search, and extensible AI/cloud hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
